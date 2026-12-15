@@ -3,25 +3,37 @@
     "company": "Financial Times",
     "role": "Engineering Manager",
     "dates": "Mar 2021 – Present",
-    "summary": "",
+    "summary": "Building internal platforms, developer tools and, most recently, AI tooling for the business. Now leading the Engineering Insights team while still building.",
     "details": [
-      "Engineering Manager, Engineering Insights (Jun 2026–present) — line managing four engineers across seniority levels, owning team delivery and roadmap, and partnering with Principal Engineers on technical direction. Current work includes the Image Service, a rebuild of an internal business operations database, and AI enablement. Focused on growing engineers, hiring, and improving how the FT measures engineering effectiveness.",
-      "Senior Software Engineer, Engineering Insights (Nov 2025–Jun 2026) — embedded in this workstream before moving into management.",
-      "Tech Lead, Origami (Dec 2023–Nov 2025) — led three platinum-tier platform services used by every engineering team at the FT; managed and mentored two engineers.",
-      "Led redesign of the FT's Image Service (millions of daily requests) — 62% average performance improvement and 99.9% cache hit rate.",
-      "Led migration of three platform services from Heroku to AWS (ECS/Fargate), improving scalability and reducing cost.",
-      "Tech Lead, Developer Automation and Martech (Mar 2021–Dec 2023) — drove platform tooling and marketing technology delivery."
+      "Engineering Manager, Engineering Insights (Jun 2026–present): line managing four engineers and owning the team's delivery and roadmap, while staying hands-on. Joined the team as a Senior Engineer in Nov 2025.",
+      "Designed and built the agent skill and eval suite for an MCP server over the FT's business operations database, letting staff query it in plain English. The evals reshaped the server's tools, cutting a typical query from seven database calls (up to 20 seconds) to one (around 2 seconds).",
+      "Led and rebuilt the business operations database website, from first designs to launch in under three months, using AI tooling throughout.",
+      "Built an AI asset registry for finding and auditing the agents and skills built across the company.",
+      "Tech Lead, Origami (Dec 2023–Nov 2025): led three platinum-tier platform services used by every engineering team at the FT, setting technical direction and keeping them stable.",
+      "Redesigned the Image Service (millions of daily requests): 62% faster image processing on average, a 99.9% cache hit rate and multi-region resilience.",
+      "Led the migration of the Image, Navigation and Build services from Heroku to AWS, improving scalability and reducing cost.",
+      "Tech Lead, Developer Automation (Mar 2021–Dec 2023): built internal tools for engineers across the FT, from notifications to repo scanning and secrets migration. Started on Martech."
     ]
   },
   {
-    "company": "Capgemini AIE",
+    "company": "Capgemini Applied Innovation Exchange",
     "role": "Emerging Technology Engineer",
     "dates": "Jul 2019 – Mar 2021",
-    "summary": "",
+    "summary": "Building prototypes for enterprise clients at Capgemini's client-facing innovation consultancy in London.",
     "details": [
-      "Worked on CornerShop, a live retail proof-of-concept in London blending digital innovation with in-store experiences.",
-      "Developed rapid prototypes using React, React Native, and Node.js to validate technical feasibility and user adoption.",
-      "Delivered fast-paced, greenfield solutions for global brands in a startup-style environment, driving ideation and experimentation."
+      "Built rapid prototypes and proofs of concept (React, React Native, Node.js) for global clients, taking rough ideas to working software.",
+      "Worked on CornerShop, a live retail proof of concept in London blending digital and in-store experiences."
+    ]
+  },
+  {
+    "company": "Pharmagraph",
+    "role": "Commissioning Engineer",
+    "dates": "Jan 2015 – Jan 2019",
+    "summary": "On site at more than 20 pharmaceutical, life sciences and aerospace facilities, delivering environmental monitoring systems.",
+    "details": [
+      "Designed, installed, commissioned and tested monitoring systems for clean rooms, GMP manufacturing and aerospace facilities in the UK and overseas.",
+      "Wrote and ran the test protocols, and worked with each customer through to sign-off.",
+      "Joined as an engineer and was promoted to Commissioning Engineer in 2017."
     ]
   }
 ]

@@ -292,13 +292,6 @@ main {
   color: var(--text);
 }
 
-.cv-content ul {
-  padding-left: 1.2rem;
-  margin-bottom: 0.6rem;
-  display: grid;
-  gap: 0.3rem;
-}
-
 .work-section > ul + ul {
   border-top: 1px solid var(--border);
   margin-top: 0.85rem;
@@ -335,24 +328,6 @@ hr {
   border: none;
   border-top: 1px solid var(--border);
   margin: 1.5rem 0;
-}
-
-.cv-content h1 {
-  margin-bottom: 0.2rem;
-}
-
-.cv-content h2 {
-  margin-top: 0.25rem;
-  margin-bottom: 0.6rem;
-}
-
-.cv-content h3 {
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-}
-
-.cv-content p {
-  margin-bottom: 0.5rem;
 }
 
 .link-list {

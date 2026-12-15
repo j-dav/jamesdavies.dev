@@ -10,13 +10,15 @@
     "format": "biome format --write .",
     "verify": "biome check --write .",
     "a11y:check": "bash scripts/a11y-check.sh",
+    "cv:pdf": "node scripts/cv-pdf.mjs",
     "prepare": "lefthook install",
     "mcp:puppeteer": "npx -y @puppeteer/mcp@latest"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
     "@biomejs/biome": "^2.4.14",
-    "lefthook": "^2.1.6"
+    "lefthook": "^2.1.6",
+    "markdown-it": "^14.1.1"
   },
   "volta": {
     "node": "24.7.0"
