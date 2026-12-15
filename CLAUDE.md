@@ -11,6 +11,7 @@ npm run clean        # Remove dist/
 npm run verify       # Lint + format with Biome (also auto-fixes)
 npm run format       # Format only with Biome
 npm run a11y:check   # Axe accessibility audit (requires Chrome/Chromium)
+npm run cv:pdf       # Render docs/cv-fde.md to docs/cv-fde.pdf (requires Chrome/Chromium/Edge)
 ```
 
 There are no automated tests. Smoke-test the dev server in a browser after changes. The pre-commit hook runs `biome check --write` and `npm run build` automatically via Lefthook.
