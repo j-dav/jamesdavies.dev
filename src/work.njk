@@ -12,6 +12,7 @@ description: Career history and engineering experience of James Davies.
     <li class="entry-title">{{ entry.role }}</li>
     <li class="entry-subtitle">{{ entry.company }}</li>
     <li class="entry-meta">{{ entry.dates }}</li>
+    {% if entry.note %}<li class="entry-meta">{{ entry.note }}</li>{% endif %}
     {% if entry.summary or entry.details %}
     <li>
       {% if entry.summary %}

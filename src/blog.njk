@@ -2,7 +2,12 @@
 layout: base.njk
 title: Blog
 description: Notes and writing from James Davies on software and building products.
+robots: noindex
 ---
+{# Blog is hidden for now: unlinked, not in the sitemap, and noindex (via the robots value above).
+   To turn it back on: delete the robots line above, re-add the link in
+   src/_includes/navbar.njk, the entry in src/sitemap.njk and the page in scripts/a11y-check.sh.
+   Do not block /blog/ in robots.txt. #}
 <section class="section-spacer empty-state">
   <h1 class="page-title">Blog</h1>
   <p>No posts published yet.</p>

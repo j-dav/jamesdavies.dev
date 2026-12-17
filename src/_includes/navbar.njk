@@ -5,7 +5,7 @@
       <nav aria-label="Primary">
         <a href="/work/" {% if page.url == "/work/" %}aria-current="page"{% endif %}>work</a>
         <a href="/projects/" {% if page.url == "/projects/" %}aria-current="page"{% endif %}>projects</a>
-        <a href="/blog/" {% if page.url == "/blog/" %}aria-current="page"{% endif %}>blog</a>
+        {# Blog hidden for now. To restore: re-add <a href="/blog/" ...>blog</a> here, and see src/blog.njk. #}
       </nav>
       <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" onclick="toggleTheme()">
         <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
