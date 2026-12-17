@@ -18,8 +18,8 @@ As a Deaf engineer, I bring a lived perspective on inclusive engineering practic
 
 ### Financial Times \- Senior Engineer
 
-**Engineering Insights** · Nov 2025 – present
-**Origami** · Dec 2023 – Nov 2025 — Senior Engineer / Tech Lead
+**Engineering Insights** · Sep 2025 – present
+**Origami** · Dec 2023 – Sep 2025 — Senior Engineer / Tech Lead
 **Internal Products** · Mar 2021 – Dec 2023 — Tech Lead, Developer Automation; Engineer, Martech
 
 #### Leadership & delivery

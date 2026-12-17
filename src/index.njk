@@ -67,6 +67,7 @@ description: Personal website of James Davies with recent work, projects, and wr
     <li class="entry-title">{{ entry.role }}</li>
     <li class="entry-subtitle">{{ entry.company }}</li>
     <li class="entry-meta">{{ entry.dates }}</li>
+    {% if entry.note %}<li class="entry-meta">{{ entry.note }}</li>{% endif %}
     {% if entry.summary %}
     <li class="entry-summary">{{ entry.summary }}</li>
     {% elif entry.details %}

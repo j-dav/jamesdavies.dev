@@ -15,7 +15,6 @@ PAGES=(
   "${BASE_URL}/"
   "${BASE_URL}/work/"
   "${BASE_URL}/projects/"
-  "${BASE_URL}/blog/"
 )
 
 if [[ "${SKIP_BUILD}" -eq 0 ]]; then

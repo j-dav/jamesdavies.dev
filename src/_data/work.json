@@ -2,14 +2,15 @@
   {
     "company": "Financial Times",
     "role": "Engineering Manager",
-    "dates": "Mar 2021 – Present",
+    "dates": "May 2026 – Present",
+    "note": "Joined the FT in March 2021",
     "summary": "Building internal platforms, developer tools and, most recently, AI tooling for the business. Now leading the Engineering Insights team while still building.",
     "details": [
-      "Engineering Manager, Engineering Insights (Jun 2026–present): line managing four engineers and owning the team's delivery and roadmap, while staying hands-on. Joined the team as a Senior Engineer in Nov 2025.",
+      "Engineering Manager, Engineering Insights (May 2026–present): line managing four engineers and owning the team's delivery and roadmap, while staying hands-on. Joined the team as a Senior Engineer in Sep 2025.",
       "Designed and built the agent skill and eval suite for an MCP server over the FT's business operations database, letting staff query it in plain English. The evals reshaped the server's tools, cutting a typical query from seven database calls (up to 20 seconds) to one (around 2 seconds).",
       "Led and rebuilt the business operations database website, from first designs to launch in under three months, using AI tooling throughout.",
       "Built an AI asset registry for finding and auditing the agents and skills built across the company.",
-      "Tech Lead, Origami (Dec 2023–Nov 2025): led three platinum-tier platform services used by every engineering team at the FT, setting technical direction and keeping them stable.",
+      "Tech Lead, Origami (Dec 2023–Sep 2025): led three platinum-tier platform services used by every engineering team at the FT, setting technical direction and keeping them stable.",
       "Redesigned the Image Service (millions of daily requests): 62% faster image processing on average, a 99.9% cache hit rate and multi-region resilience.",
       "Led the migration of the Image, Navigation and Build services from Heroku to AWS, improving scalability and reducing cost.",
       "Tech Lead, Developer Automation (Mar 2021–Dec 2023): built internal tools for engineers across the FT, from notifications to repo scanning and secrets migration. Started on Martech."
